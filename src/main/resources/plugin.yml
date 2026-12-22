@@ -1,0 +1,6 @@
+name: alpaca-captcha-plugin
+version: '${version}'
+
+main: dev.AlpacasAreOP.alpacaCaptchaPlugin.AlpacaCaptchaPlugin
+api-version: '26.2'
+load: POSTWORLD
